@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "w3relay": {
+      "url": "https://api.w3relay.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${W3RELAY_AGENT_KEY}"
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "w3relay",
+  "description": "Add a working contact form to any site: create forms, get code, send a test and read submissions.",
+  "version": "1.0.0",
+  "author": {
+    "name": "W3Relay",
+    "email": "support@w3relay.com"
+  },
+  "homepage": "https://w3relay.com/docs/mcp/",
+  "repository": "https://github.com/w3relay/w3relay-mcp",
+  "license": "MIT",
+  "keywords": [
+    "contact-form",
+    "form-backend",
+    "forms",
+    "static-site",
+    "mcp"
+  ],
+  "variables": {
+    "type": "object",
+    "properties": {
+      "W3RELAY_AGENT_KEY": {
+        "type": "string",
+        "description": "Your W3Relay agent key, from https://app.w3relay.com/api-keys with AI assistant (MCP) ticked."
+      }
+    },
+    "required": [
+      "W3RELAY_AGENT_KEY"
+    ]
+  }
+}

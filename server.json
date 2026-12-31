@@ -1,0 +1,45 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.w3relay/w3relay",
+  "title": "W3Relay",
+  "description": "Add a contact form to any site: create forms, get code, send a test and read submissions.",
+  "version": "1.0.1",
+  "websiteUrl": "https://w3relay.com/docs/mcp/",
+  "repository": {
+    "url": "https://github.com/w3relay/w3relay-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://w3relay.com/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.w3relay.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Your W3Relay agent key, sent as a Bearer token. Create a free one in the dashboard under API Keys.",
+          "value": "Bearer {agent_key}",
+          "isRequired": true,
+          "isSecret": true,
+          "variables": {
+            "agent_key": {
+              "description": "W3Relay agent key, from https://app.w3relay.com/api-keys with AI assistant (MCP) ticked.",
+              "isRequired": true,
+              "isSecret": true,
+              "format": "string",
+              "placeholder": "rk_live_..."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
